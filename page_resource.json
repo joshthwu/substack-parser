@@ -1,0 +1,24 @@
+{
+    "unclestocknotes": {
+        "title": "unclestocknotes",
+        "base_url": "https://unclestocknotes.substack.com/api/v1/archive",
+        "tags": [
+            {
+                "name": "industrytrend",
+                "id": "a6f3cd9a-21c3-497e-bc9e-61bddd886728"
+            },
+            {
+                "name": "financialanaysis",
+                "id": "9adf3392-e810-43dd-b691-279427e2571a"
+            },
+            {
+                "name": "beginnervillage",
+                "id": "226432bf-ec01-4d4c-a67a-625fc451b0dd"
+            },
+            {
+                "name": "uncle",
+                "id": "029f5ada-bbda-4ddd-9635-399d94b57a1e"
+            }
+        ]
+    }
+}
